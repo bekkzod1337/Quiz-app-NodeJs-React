@@ -1,0 +1,6 @@
+{"level":"error","message":"listen EADDRINUSE: address already in use :::3000","timestamp":"2025-01-09T13:26:36.747Z","type":"uncaughtException"}
+{"level":"error","message":"listen EADDRINUSE: address already in use :::3000","timestamp":"2025-01-09T13:27:32.569Z","type":"uncaughtException"}
+{"level":"error","message":"connect ECONNREFUSED 127.0.0.1:5432","timestamp":"2025-05-01T10:53:06.723Z","type":"Server Initialization Error"}
+{"level":"error","message":"connect ECONNREFUSED 127.0.0.1:5432","timestamp":"2025-05-01T11:16:00.019Z","type":"Server Initialization Error"}
+{"level":"error","message":"database \"erp-0.0.1\" does not exist","timestamp":"2025-05-08T11:54:29.022Z","type":"Server Initialization Error"}
+{"level":"error","message":"database \"erp-0.0.1\" does not exist","timestamp":"2025-05-08T11:55:04.562Z","type":"Server Initialization Error"}
